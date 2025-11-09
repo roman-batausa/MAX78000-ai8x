@@ -1,0 +1,138 @@
+2025-10-13 18:03:57,053 - Log file for this run: C:\Users\Roman\Desktop\sy2025-2026\COE187\lab2\ai8x-training\logs\2025.10.13-180357\2025.10.13-180357.log
+2025-10-13 18:03:57,055 - Configuring device: MAX78000, simulate=False.
+2025-10-13 18:03:57,116 - No CUDA, ROCm, or MPS hardware acceleration, training will be slow
+2025-10-13 18:03:57,139 - 
+2025-10-13 18:03:57,140 - --------------------------------------------------------
+2025-10-13 18:03:57,141 - Logging to TensorBoard - remember to execute the server:
+2025-10-13 18:03:57,141 - > tensorboard --logdir='./logs'
+2025-10-13 18:03:57,141 - 
+2025-10-13 18:03:57,748 - Optimizer Type: <class 'torch.optim.adam.Adam'>
+2025-10-13 18:03:57,748 - Optimizer Args: {'lr': 0.001, 'betas': (0.9, 0.999), 'eps': 1e-08, 'weight_decay': 0.0, 'amsgrad': False, 'maximize': False, 'foreach': None, 'capturable': False, 'differentiable': False, 'fused': None}
+2025-10-13 18:03:57,874 - Reading compression schedule from: policies/schedule-catsdogs.yaml
+2025-10-13 18:03:57,878 - torch.compile() not available, using "eager" mode
+2025-10-13 18:03:57,878 - Dataset sizes:
+	training=502
+	validation=55
+	test=140
+2025-10-13 18:03:57,879 - 
+
+2025-10-13 18:03:57,879 - Training epoch: 502 samples (256 per mini-batch, world size: 1)
+2025-10-13 18:04:41,651 - Epoch: [0][    2/    2]    Overall Loss 0.691604    Objective Loss 0.691604    Top1 53.386454    LR 0.001000    Time 21.885227    
+2025-10-13 18:04:42,959 - --- validate (epoch=0)-----------
+2025-10-13 18:04:42,959 - 55 samples (256 per mini-batch)
+2025-10-13 18:05:10,785 - Epoch: [0][    1/    1]    Loss 0.727280    Top1 40.000000    
+2025-10-13 18:05:12,160 - ==> Top1: 40.000    Loss: 0.727
+
+2025-10-13 18:05:12,160 - ==> Confusion:
+[[ 2 26]
+ [ 7 20]]
+
+2025-10-13 18:05:12,283 - ==> Best [Top1: 40.000   Params: 57776 on epoch: 0]
+2025-10-13 18:05:12,283 - Saving checkpoint to: logs\2025.10.13-180357\checkpoint.pth.tar
+2025-10-13 18:05:12,299 - 
+
+2025-10-13 18:05:12,299 - Training epoch: 502 samples (256 per mini-batch, world size: 1)
+2025-10-13 18:05:56,668 - Epoch: [1][    2/    2]    Overall Loss 0.694345    Objective Loss 0.694345    Top1 53.386454    LR 0.001000    Time 22.184857    
+2025-10-13 18:05:57,900 - --- validate (epoch=1)-----------
+2025-10-13 18:05:57,900 - 55 samples (256 per mini-batch)
+2025-10-13 18:06:25,849 - Epoch: [1][    1/    1]    Loss 0.703273    Top1 47.272727    
+2025-10-13 18:06:27,140 - ==> Top1: 47.273    Loss: 0.703
+
+2025-10-13 18:06:27,140 - ==> Confusion:
+[[11 17]
+ [12 15]]
+
+2025-10-13 18:06:27,205 - ==> Best [Top1: 47.273   Params: 57776 on epoch: 1]
+2025-10-13 18:06:27,205 - Saving checkpoint to: logs\2025.10.13-180357\checkpoint.pth.tar
+2025-10-13 18:06:27,229 - 
+
+2025-10-13 18:06:27,230 - Training epoch: 502 samples (256 per mini-batch, world size: 1)
+2025-10-13 18:07:05,139 - Epoch: [2][    2/    2]    Overall Loss 0.684009    Objective Loss 0.684009    Top1 54.780876    LR 0.001000    Time 18.954696    
+2025-10-13 18:07:06,197 - --- validate (epoch=2)-----------
+2025-10-13 18:07:06,197 - 55 samples (256 per mini-batch)
+2025-10-13 18:07:34,034 - Epoch: [2][    1/    1]    Loss 0.709117    Top1 40.000000    
+2025-10-13 18:07:35,298 - ==> Top1: 40.000    Loss: 0.709
+
+2025-10-13 18:07:35,298 - ==> Confusion:
+[[ 0 28]
+ [ 5 22]]
+
+2025-10-13 18:07:35,363 - ==> Best [Top1: 47.273   Params: 57776 on epoch: 1]
+2025-10-13 18:07:35,363 - Saving checkpoint to: logs\2025.10.13-180357\checkpoint.pth.tar
+2025-10-13 18:07:35,378 - 
+
+2025-10-13 18:07:35,380 - Training epoch: 502 samples (256 per mini-batch, world size: 1)
+2025-10-13 18:08:18,033 - Epoch: [3][    2/    2]    Overall Loss 0.677333    Objective Loss 0.677333    Top1 55.577689    LR 0.001000    Time 21.326495    
+2025-10-13 18:08:19,079 - --- validate (epoch=3)-----------
+2025-10-13 18:08:19,079 - 55 samples (256 per mini-batch)
+2025-10-13 18:08:46,019 - Epoch: [3][    1/    1]    Loss 0.730094    Top1 38.181818    
+2025-10-13 18:08:47,252 - ==> Top1: 38.182    Loss: 0.730
+
+2025-10-13 18:08:47,252 - ==> Confusion:
+[[14 14]
+ [20  7]]
+
+2025-10-13 18:08:47,312 - ==> Best [Top1: 47.273   Params: 57776 on epoch: 1]
+2025-10-13 18:08:47,312 - Saving checkpoint to: logs\2025.10.13-180357\checkpoint.pth.tar
+2025-10-13 18:08:47,312 - 
+
+2025-10-13 18:08:47,312 - Training epoch: 502 samples (256 per mini-batch, world size: 1)
+2025-10-13 18:09:27,757 - Epoch: [4][    2/    2]    Overall Loss 0.688558    Objective Loss 0.688558    Top1 54.581673    LR 0.001000    Time 20.222609    
+2025-10-13 18:09:28,765 - --- validate (epoch=4)-----------
+2025-10-13 18:09:28,765 - 55 samples (256 per mini-batch)
+2025-10-13 18:09:55,725 - Epoch: [4][    1/    1]    Loss 0.693751    Top1 54.545455    
+2025-10-13 18:09:56,961 - ==> Top1: 54.545    Loss: 0.694
+
+2025-10-13 18:09:56,962 - ==> Confusion:
+[[21  7]
+ [18  9]]
+
+2025-10-13 18:09:57,045 - ==> Best [Top1: 54.545   Params: 57776 on epoch: 4]
+2025-10-13 18:09:57,046 - Saving checkpoint to: logs\2025.10.13-180357\checkpoint.pth.tar
+2025-10-13 18:09:57,070 - --- test (ckpt) ---------------------
+2025-10-13 18:09:57,070 - 140 samples (256 per mini-batch)
+2025-10-13 18:10:24,141 - Test: [    1/    1]    Loss 0.696453    Top1 52.857143    
+2025-10-13 18:10:25,226 - ==> Top1: 52.857    Loss: 0.696
+
+2025-10-13 18:10:25,227 - ==> Confusion:
+[[45 25]
+ [41 29]]
+
+2025-10-13 18:10:25,230 - --- test (best) ---------------------
+2025-10-13 18:10:25,231 - => loading checkpoint logs\2025.10.13-180357\best.pth.tar
+2025-10-13 18:10:25,256 - => Checkpoint contents:
++----------------------+-------------+-----------+
+| Key                  | Type        | Value     |
+|----------------------+-------------+-----------|
+| arch                 | str         | ai85cdnet |
+| compression_sched    | dict        |           |
+| epoch                | int         | 4         |
+| extras               | dict        |           |
+| optimizer_state_dict | dict        |           |
+| optimizer_type       | type        | Adam      |
+| state_dict           | OrderedDict |           |
++----------------------+-------------+-----------+
+
+2025-10-13 18:10:25,256 - => Checkpoint['extras'] contents:
++--------------+--------+---------+
+| Key          | Type   |   Value |
+|--------------+--------+---------|
+| best_epoch   | int    |  4      |
+| best_mAP     | int    |  0      |
+| best_top1    | float  | 54.5455 |
+| current_mAP  | int    |  0      |
+| current_top1 | float  | 54.5455 |
++--------------+--------+---------+
+
+2025-10-13 18:10:25,256 - Loaded compression schedule from checkpoint (epoch 4)
+2025-10-13 18:10:25,262 - => loaded 'state_dict' from checkpoint 'logs\2025.10.13-180357\best.pth.tar'
+2025-10-13 18:10:25,262 - 140 samples (256 per mini-batch)
+2025-10-13 18:10:52,101 - Test: [    1/    1]    Loss 0.696453    Top1 52.857143    
+2025-10-13 18:10:53,324 - ==> Top1: 52.857    Loss: 0.696
+
+2025-10-13 18:10:53,326 - ==> Confusion:
+[[45 25]
+ [41 29]]
+
+2025-10-13 18:10:53,330 - 
+2025-10-13 18:10:53,331 - Log file for this run: C:\Users\Roman\Desktop\sy2025-2026\COE187\lab2\ai8x-training\logs\2025.10.13-180357\2025.10.13-180357.log
