@@ -1,0 +1,1 @@
+python train.py --epochs 100 --optimizer Adam --lr 0.001 --wd 0 --deterministic --compress policies/schedule-catsdogs.yaml --model ai85cdnet --dataset vegetable_images --confusion --param-hist --embedding --enable-tensorboard --device MAX78000 "$@"
